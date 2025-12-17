@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact-form</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contact-container">
+        <form action="https://api.web3forms.com/submit" method="POST" class="contact-left">
+            <div class="contact-left-title">
+                <h2>Get in touch</h2>
+                <hr />
+            </div>
+             <input type="hidden" name="access_key" value="f8bd060a-bae9-48cc-bd9f-619b22799b68">
+            <input type="text" name="name" placeholder="Your name" class="contact-inputs" required>
+            <input type="email" name="email" placeholder="Your email" class="contact-inputs" required>
+            <textarea name="message" placeholder="Your message" class="contact-inputs" required></textarea>
+            <!--  /*The required attribute in HTML is used to make a form field mandatory — meaning the user must fill it in before submitting the form.*/ -->
+            <button type="submit">Submit <i class="fa-solid fa-arrow-down"></i></button>
+        </form>
+        <div class="contact-right">
+            <img src="form-img.jpg" alt="form-img">
+        </div>
+    </div>
+</body>
+</html>

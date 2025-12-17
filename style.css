@@ -1,0 +1,98 @@
+
+* {
+    margin: 0;                  /* remove outer spacing */
+    padding: 0;                 /* remove inner spacing */
+    box-sizing: border-box;     /* include padding/border in width/height */
+}
+
+
+body {
+    font-family: 'Outfit', sans-serif;        /* main font */
+    background: linear-gradient(#ffdad5, #fff7f9); /* peach-to-pink background */
+}
+
+.contact-container {
+    height: 100vh;              /* full screen height */
+    display: flex;              /* flex layout */
+    align-items: center;        /* vertical center */
+    justify-content: space-evenly; /* even spacing between items */
+}
+
+
+.contact-left {
+    display: flex;
+    flex-direction: column;     /* stack items vertically */
+    align-items: start;         /* align items to top/left */
+    gap: 20px;                  /* space between items */
+}
+
+.contact-left-title h2 {
+    font-weight: 600;
+    color: #a363aa;
+    font-size: 40px;
+    margin-bottom: 5px;
+}
+
+.contact-left-title hr {
+    border: none;
+    width: 120px;
+    height: 5px;
+    background-color: #a363aa;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+
+.contact-inputs {
+    width: 400px;
+    height: 50px;
+    border: none;
+    outline: none;
+    padding: 25px;
+    font-weight: 500;
+    color: #666;
+    border-radius: 50px;
+}
+
+.contact-left textarea {
+    height: 140px;
+    padding-top: 15px;
+    border-radius: 20px;
+}
+
+.contact-inputs:focus {
+    border: 2px solid #ff994f;  
+}
+
+.contact-inputs::placeholder {
+    color: #a9a9a9;
+}
+
+.contact-left button {
+    display: flex;
+    align-items: center;
+    padding: 15px 30px;
+    font-size: 16px;
+    color: #fff;
+    gap: 10px;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(270deg, #ff994f, #fa6d86); 
+    cursor: pointer;
+}
+
+.contact-left button img{
+    height: 15px;
+}
+.contact-right img{
+    width: 500px;
+}
+@media(max-width:800px){
+    .contact-inputs{
+        width: 80vw;   /* input width adjusts for smaller screens */
+    }
+    .contact-right{
+        display: none;  /* hide right section on small screens */
+    }
+}
+/*f8bd060a-bae9-48cc-bd9f-619b22799b68*/
